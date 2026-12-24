@@ -404,6 +404,37 @@ p{ margin: 0 0 1em; }
   margin-bottom: 0;
   font-style: italic;
 }
+.menu-panel-drinks{ gap: 16px 56px; }
+.menu-panel-drinks .menu-item{ padding-bottom: 12px; }
+.menu-panel-drinks .menu-item-head{ margin-bottom: 0; }
+.menu-item-head h4{
+  font-family: var(--font-body);
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--ink);
+  margin: 0;
+}
+.menu-item-head h4 em{ font-size: 14px; color: var(--ink-70); }
+.menu-group{
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  font-size: 20px;
+  margin: 32px 0 4px;
+}
+.menu-group:first-child{ margin-top: 0; }
+.menu-group span{
+  font-family: var(--font-body);
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--ink-70);
+}
 .menu-more{ text-align: center; margin-top: 48px; }
 
 /* ---------- Gallery ---------- */
@@ -692,4 +723,10 @@ p{ margin: 0 0 1em; }
   .closer-actions .text-link{ align-self: flex-start; }
   .about-media-accent{ right: -16px; bottom: -16px; width: 44%; border-width: 4px; }
   .menu-item-head{ flex-direction: column; gap: 2px; align-items: flex-start; }
+  .menu-panel-drinks{ gap: 14px; }
+  .menu-panel-drinks .menu-item-head{ flex-direction: row; gap: 16px; align-items: baseline; }
+}
+
+@media (max-width: 340px){
+  .menu-tab{ padding: 14px 2px; font-size: 11px; letter-spacing: .02em; }
 }
