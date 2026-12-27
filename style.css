@@ -714,8 +714,8 @@ p{ margin: 0 0 1em; }
   .hero-actions .btn{ width: 100%; }
   .menu-panel{ grid-template-columns: 1fr; gap: 26px; }
   .gallery-grid{ grid-template-columns: repeat(2, 1fr); }
-  .footer-grid{ grid-template-columns: 1fr; gap: 36px; }
-  .footer-bottom{ flex-direction: column; text-align: left; }
+  .footer-grid{ grid-template-columns: 1fr; gap: 36px; padding-bottom: 36px; }
+  .footer-bottom{ flex-direction: column; text-align: left; padding-block: 22px; }
   .visit .section-title-light{ text-align: left; }
   .closer-inner{ text-align: left; }
   .closer-actions{ flex-direction: column; align-items: stretch; }
