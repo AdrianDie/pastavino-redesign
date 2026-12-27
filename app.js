@@ -113,6 +113,7 @@
   ];
   window.dataLayer = window.dataLayer || [];
   document.addEventListener('click', function (e) {
+    if (!window.samtykkeTil || !window.samtykkeTil('ads')) return;
     var a = e.target.closest('a[href]');
     if (!a) return;
     adsClicks.forEach(function (c) {
