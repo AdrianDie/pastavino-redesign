@@ -104,4 +104,19 @@
       el.classList.add("is-visible");
     });
   }
+
+  // Google Ads: bord, takeaway og telefon. Måles på lenken, ikke knappeteksten.
+  var adsClicks = [
+    ['booking.gastroplanner.no', 'AW-17305551721/0vxLCOH3wJUdEOmG97tA'],
+    ['order.gastroplanner.no', 'AW-17305551721/bCqqCN63rNYdEOmG97tA'],
+    ['tel:', 'AW-17305551721/Ke14COG3rNYdEOmG97tA']
+  ];
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a) return;
+    adsClicks.forEach(function (c) {
+      if (a.href.indexOf(c[0]) > -1) (function () { window.dataLayer.push(arguments); })('event', 'conversion', { send_to: c[1] });
+    });
+  });
 })();
