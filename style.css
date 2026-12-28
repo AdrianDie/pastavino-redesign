@@ -40,6 +40,7 @@
   --ink-45: rgba(34,34,34,.45);
   --ink-15: rgba(34,34,34,.15);
   --accent: #6E2A3A;
+  --tint: #F4EBDC;
 
   --font-display: "Archivo Narrow", "Arial Narrow", sans-serif;
   --font-body: "EB Garamond", Garamond, Georgia, serif;
@@ -196,7 +197,7 @@ p{ margin: 0 0 1em; }
 .nav-cta:hover{ background: transparent; color: #fff; }
 
 .site-header.scrolled{
-  background: var(--canvas);
+  background: var(--tint);
   padding: 16px 0;
   border-bottom-color: var(--ink-15);
 }
@@ -571,7 +572,7 @@ p{ margin: 0 0 1em; }
 }
 
 /* ---------- Footer ---------- */
-.site-footer{ background: var(--canvas); color: var(--ink-70); padding: 76px 0 0; border-top: 1px solid var(--ink-15); }
+.site-footer{ background: var(--tint); color: var(--ink-70); padding: 76px 0 0; border-top: 1px solid var(--ink-15); }
 .footer-grid{
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr;
@@ -607,7 +608,7 @@ p{ margin: 0 0 1em; }
 .reveal{ opacity: 1; }
 
 /* ================= Mobile full-screen nav takeover (Cutler signature) ================= */
-.site-header:has(.main-nav.is-open){ background: var(--canvas); border-bottom-color: var(--ink-15); }
+.site-header:has(.main-nav.is-open){ background: var(--tint); border-bottom-color: var(--ink-15); }
 .site-header:has(.main-nav.is-open) .logo-img{ display: none; }
 .site-header:has(.main-nav.is-open) .logo-img-color{ display: block; }
 .site-header:has(.main-nav.is-open) .hamburger span{ background: var(--ink); }
@@ -618,7 +619,7 @@ p{ margin: 0 0 1em; }
     inset: 0;
     width: 100%;
     height: 100dvh;
-    background: var(--canvas);
+    background: var(--tint);
     opacity: 0;
     visibility: hidden;
     transition: opacity .3s ease, visibility 0s linear .3s;
